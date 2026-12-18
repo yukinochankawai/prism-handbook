@@ -11,7 +11,10 @@ on:
         type: boolean
         default: true
   schedule:
-    - cron: '0 4 * * *' # 13:00 JST
+    # GitHub Actions uses UTC. Times in the comments are in Japan.
+    - cron: '5 3 * * *'            # 12:05 JST
+    - cron: '0 4 * * *'            # 13:00 JST
+    - cron: '30 4,5,7,10,14 * * *' # 13:30, 14:30, 16:30, 19:30, 23:30 JST
 
 permissions: {}
 concurrency:
