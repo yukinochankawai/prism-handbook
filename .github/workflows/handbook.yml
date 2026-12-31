@@ -35,7 +35,7 @@ jobs:
           package-manager-cache: false
       - name: 公開用ソースを検証して展開
         run: |
-          echo 'cfee5627c9dba5060c965c1c2311ae5875c643a496c35b4afd851e906f09aea8  prism-source.zip' | sha256sum -c -
+          echo 'c1d23f985db785f5cf1cb7127fa4a8aa560c9ee341e7f7769a0fb555cc8fe9dd  prism-source.zip' | sha256sum -c -
           mkdir handbook
           unzip -q prism-source.zip -d handbook
           if [ -f catalogue.json ]; then
